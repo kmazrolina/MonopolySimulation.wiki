@@ -34,18 +34,4 @@ The strength of this QLearning Agent lies in its end game total wealth. It was t
 ![cash_players](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/player_comp/cash_players.png)
 ![properties_owned_player](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/player_comp/properties_owned_player.png)
 
----
-
-# QLearning Reward Strategy Comparison
-Additional statiscics comparing different reward strategies for QLearning Agent.
-## Results 
-
-### Average gameplay and truns before bankruptcy
-![avg_before_lose_player](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/reward_strategy_comp/avg_turns_before_lose.png)
-![avg_turns](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/reward_strategy_comp/avg_turns.png)
-
-
-### Player Wealth
-![cash_players](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/reward_strategy_comp/cash.png)
-![properties_owned_player](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/reward_strategy_comp/properties_owned_player.png)
 
