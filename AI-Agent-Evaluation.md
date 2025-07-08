@@ -45,9 +45,9 @@ Additional statiscics comparing different reward strategies for QLearning Agent.
 ![avg_turns](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/reward_strategy_comp/avg_turns.png)
 
 ### Bankruptcy Rate
-![bankruptcies_players](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/player_comp/bankruptcies_players.png)
+![bankruptcies_players](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/reward_strategy_comp/bankruptcies_players.png)
 
 ### Player Wealth
 ![cash_players](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/reward_strategy_comp/cash.png)
-![properties_owned_player](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/player_comp/properties_owned_player.png)
+![properties_owned_player](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/reward_strategy_comp/properties_owned_player.png)
 
