@@ -16,6 +16,8 @@ Where:
 - $s'$ is the next state
 - $a'$ represents possible next actions
 
+![params_in_gui](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/qlearning_config.png)
+
 
 ## Agent Behavior
 
