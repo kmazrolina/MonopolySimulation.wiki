@@ -30,7 +30,7 @@ The bankruptcy rates for never-buying agent and always-buying agent are 0:100%, 
 
 ### Player Wealth
 
-The strength of this QLearning Agent lies in its end game total wealth. It was trained to maximize both property count and cash which is significantly higher on average than other players'.
+The QLearining Agent keeps optimal low cash value but invests in properties.
 ![cash_players](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/player_comp/cash_players.png)
 ![properties_owned_player](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/player_comp/properties_owned_player.png)
 
