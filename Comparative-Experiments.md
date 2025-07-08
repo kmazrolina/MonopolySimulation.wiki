@@ -12,6 +12,8 @@ Player had to always buy properties.
 
 ### Bankruptcy Rate
 
+### Player Wealth
+
 ---
 
 # Player Type Comparison
@@ -22,6 +24,8 @@ Player had to always buy properties.
 
 
 ### Bankruptcy Rate
+
+### Player Wealth
 
 
 ---
@@ -34,3 +38,5 @@ Player had to always buy properties.
 
 
 ### Bankruptcy Rate
+
+### Player Wealth
