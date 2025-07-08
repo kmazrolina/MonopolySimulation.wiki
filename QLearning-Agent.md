@@ -2,13 +2,19 @@
 
  **Q-Learning** is a Reinforcement Learning algorithm that updates value estimates for state-action pairs. Supported reward strategies are 'dense', 'sparse', and 'mixed' reward systems to shape learning behavior.
 
-## Agent Parameters
+The Q-Learning update rule is given by:
 
-- **Alpha (α):** Learning rate — how quickly the agent updates its knowledge.
-- **Gamma (γ):** Discount factor — importance of future rewards.
-- **Epsilon (ε):** Exploration rate — chance of taking a random action.
-- **Reward Strategy:** Determines when and how rewards are given.
-- **Start Cash:** Initial money for the player.
+$$
+Q(s, a) \leftarrow Q(s, a) + \alpha \left[ r + \gamma \max_{a'} Q(s', a') - Q(s, a) \right]
+$$
+
+Where:
+- $Q(s, a)$ is the current Q-value for state $s$ and action $a$
+- $\alpha$ is the learning rate
+- $r$ is the reward received after taking action $a$ in state $s$
+- $\gamma$ is the discount factor
+- $s'$ is the next state
+- $a'$ represents possible next actions
 
 
 ## Agent Behavior
