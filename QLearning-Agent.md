@@ -18,8 +18,17 @@ Where:
 
 ![params_in_gui](https://github.com/kmazrolina/MonopolySimulation/blob/main/pic/qlearning_config.png)
 
+## Agent State
+The agent’s state representation is intentionally minimal to promote generalization and faster learning while capturing the key features that influence game outcomes. Each state is defined by:
 
-## Agent Behavior
+- Player Cash
+- Number of Properties Owned
+
+The state space design is compact, reducing sparsity and ensuring that the learned Q-values apply across a wide range of similar situations. This design allows the agent to focus on resource management (cash) and asset accumulation (property count), which are directly tied to both winning and survival.
+
+
+
+## Agent Action
 
 Agent Chooses between **buy** or **skip** when landing on a property. It uses the Q-table to evaluate the long-term value of each choice. It updates Q-values after each decision based on received reward and next state. This allows it to learn to maximize cumulative rewards over time.
 
@@ -33,13 +42,19 @@ Agent Chooses between **buy** or **skip** when landing on a property. It uses th
 | Sparse   | Only win or lose       | Large win reward, heavy loss penalty |
 | Mixed    | Both action & outcome  | Moderate rewards and penalties |
 
+Rewards:
+- Buy: +50, minus −100 if cash < 500, −500 if cash < 100
+- Skip: +30
+- Win: +5000 + remaining cash
+- Lose: −5000
+
+This design encourages smart buying, financial caution, and winning with wealth.
 
 ## Game End Handling
-
 On **Win** the agent receives a positive reward based on remaining cash and owned properties.
 On **Loss** it receives negative reward (punishment).
 Rewards help the agent refine future decisions.
 
 
 ## Evaluation Mode
-Can be used over some amout of games spent on training. It disables learning updates and allows for testing the agent's learned strategy without further training.
+Sets epsilon=0 (pure exploitation). Can be used over some amout of games spent on training. It disables learning updates and allows for testing the agent's learned strategy without further training.
